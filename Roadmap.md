@@ -12,7 +12,7 @@ Enhancing the look, feel, and navigation of the existing dashboard.
 
 [X] Entity Visibility Redesign: Overhaul the "Entities Visibility" section in Settings. Create a responsive, user-friendly interface (e.g., searchable lists, bulk toggles, clear categorizations) that works beautifully on both desktop and mobile.
 
-[ ] Entity Control Popups: Redesign the device control popups/drawers (lights, climate, fans, covers, etc.) to improve touch-friendliness, visual aesthetics, and layout consistency across different device types.
+[X] Entity Control Popups: Redesign the device control popups/drawers (lights, climate, fans, covers, etc.) to improve touch-friendliness, visual aesthetics, and layout consistency across different device types.
 
 Phase 2: The Global Edit Mode & Overview
 
