@@ -60,7 +60,7 @@ Refining the security hub and camera streams.
 
 [ ] Alarm Panel Redesign: Redesign the Alarm Control Panel UI, specifically focusing on how bypassed entities (e.g., open windows ignored during arming) are displayed and managed.
 
-[ ] Camera Live Feeds: Finalize and polish the camera live feeds (ensuring the WebRTC/Preview mode architecture is fully deployed across the overview and security pages).
+[X] Camera Live Feeds: Finalize and polish the camera live feeds (ensuring the WebRTC/Preview mode architecture is fully deployed across the overview and security pages).
 
 Phase 5: Productivity & Daily Life
 
