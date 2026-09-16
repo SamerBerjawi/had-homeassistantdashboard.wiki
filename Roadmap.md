@@ -74,9 +74,9 @@ Phase 6: Advanced Integrations & Homelab
 
 Bringing broader network and server management into the dashboard by expanding existing views.
 
-[ ] AdGuard Home Analytics (Network Page):
+[X] AdGuard Home Analytics (Network Page):
 
-...[ ] Fix and optimize the AdGuard analytics charts (resolving data mapping or Visx rendering issues).
+...[X] Fix and optimize the AdGuard analytics charts (resolving data mapping or Visx rendering issues).
 
 [ ] Media Servers / Arr Stack (Media Page):
 
